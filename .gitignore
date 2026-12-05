@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+.demo-output/
+.vcere-test-out/
+evidence/
+capsules/

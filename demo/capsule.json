@@ -1,0 +1,234 @@
+{
+  "adaptation": {
+    "correct": null,
+    "recommended_level": "L2",
+    "response": null,
+    "start_level": "L2",
+    "status": "unanswered"
+  },
+  "commit": {
+    "author": "VC-ERE Demo",
+    "body": "Pasted note lists include separators and trailing spaces. Normalize them before counting.",
+    "date": "2026-01-01T00:00:00Z",
+    "files": [
+      {
+        "added": 2,
+        "deleted": 1,
+        "path": "notes.py",
+        "status": "M"
+      },
+      {
+        "added": 0,
+        "deleted": 0,
+        "path": "tests/__init__.py",
+        "status": "A"
+      },
+      {
+        "added": 12,
+        "deleted": 0,
+        "path": "tests/test_notes.py",
+        "status": "A"
+      }
+    ],
+    "sha": "24dddef69a608d959cb8b3cf26ce96547965beda",
+    "short": "24dddef",
+    "source": {
+      "name": "demo-notes",
+      "roots": [
+        "6ce837dfe784727762044295f04e64037f1bf5ed"
+      ],
+      "shallow": false
+    },
+    "subject": "Ignore blank notes and trim whitespace",
+    "top_level": [
+      "notes.py",
+      "tests"
+    ]
+  },
+  "contract": "v0.7 (public preview)",
+  "generator": "vcere 0.7.2",
+  "levels": [
+    {
+      "audience": "AI에게 개발을 맡긴 사람",
+      "focus": "무슨 일이 있었고, 작동하는가?",
+      "level": "L1",
+      "sentences": [
+        {
+          "refs": [
+            "commit:24dddef69a608d959cb8b3cf26ce96547965beda",
+            "tests:demo-notes:results/unittest.json"
+          ],
+          "text": "커밋 24dddef에서 파일 3개가 바뀌었고, 테스트 3개가 모두 통과했습니다."
+        }
+      ]
+    },
+    {
+      "audience": "AI에게 개발을 맡긴 사람",
+      "focus": "왜, 어디가 바뀌었는가?",
+      "level": "L2",
+      "sentences": [
+        {
+          "refs": [
+            "commit:24dddef69a608d959cb8b3cf26ce96547965beda"
+          ],
+          "text": "커밋 제목은 'Ignore blank notes and trim whitespace'입니다."
+        },
+        {
+          "refs": [
+            "commit:24dddef69a608d959cb8b3cf26ce96547965beda",
+            "file:notes.py",
+            "file:tests/__init__.py",
+            "file:tests/test_notes.py"
+          ],
+          "text": "파일 3개가 바뀌었습니다(추가 2개, 수정 1개)."
+        },
+        {
+          "refs": [
+            "file:notes.py",
+            "file:tests/__init__.py",
+            "file:tests/test_notes.py"
+          ],
+          "text": "바뀐 영역은 (최상위), tests입니다."
+        },
+        {
+          "refs": [
+            "commit:24dddef69a608d959cb8b3cf26ce96547965beda"
+          ],
+          "text": "커밋 메시지가 밝힌 이유는 'Pasted note lists include separators and trailing spaces. Normalize them before counting.'입니다."
+        },
+        {
+          "refs": [
+            "tests:demo-notes:results/unittest.json"
+          ],
+          "text": "테스트 3개가 모두 통과했습니다."
+        }
+      ]
+    },
+    {
+      "audience": "AI에게 개발을 맡긴 사람",
+      "focus": "코드 수준의 증거는 무엇인가?",
+      "level": "L3",
+      "sentences": [
+        {
+          "refs": [
+            "file:notes.py",
+            "commit:24dddef69a608d959cb8b3cf26ce96547965beda"
+          ],
+          "text": "notes.py: 수정, +2 −1줄."
+        },
+        {
+          "refs": [
+            "file:tests/__init__.py",
+            "commit:24dddef69a608d959cb8b3cf26ce96547965beda"
+          ],
+          "text": "tests/__init__.py: 추가, +0 −0줄."
+        },
+        {
+          "refs": [
+            "file:tests/test_notes.py",
+            "commit:24dddef69a608d959cb8b3cf26ce96547965beda"
+          ],
+          "text": "tests/test_notes.py: 추가, +12 −0줄."
+        },
+        {
+          "refs": [
+            "test:tests.test_notes.NoteCounts.test_blank_lines_are_ignored",
+            "tests:demo-notes:results/unittest.json"
+          ],
+          "text": "테스트 tests.test_notes.NoteCounts.test_blank_lines_are_ignored: ok."
+        },
+        {
+          "refs": [
+            "test:tests.test_notes.NoteCounts.test_case_insensitivity",
+            "tests:demo-notes:results/unittest.json"
+          ],
+          "text": "테스트 tests.test_notes.NoteCounts.test_case_insensitivity: ok."
+        },
+        {
+          "refs": [
+            "test:tests.test_notes.NoteCounts.test_distinct_notes",
+            "tests:demo-notes:results/unittest.json"
+          ],
+          "text": "테스트 tests.test_notes.NoteCounts.test_distinct_notes: ok."
+        },
+        {
+          "refs": [
+            "tests:demo-notes:results/unittest.json"
+          ],
+          "text": "테스트 증거의 분류는 real입니다."
+        }
+      ]
+    }
+  ],
+  "provenance": {
+    "adaptive_rule": "release-defined",
+    "level_definitions": "release-defined",
+    "test_evidence": "real"
+  },
+  "quiz": {
+    "answer": "A",
+    "choices": [
+      {
+        "id": "A",
+        "text": "OK"
+      },
+      {
+        "id": "B",
+        "text": "FAILED"
+      },
+      {
+        "id": "C",
+        "text": "NO TESTS RAN"
+      }
+    ],
+    "level": "L1",
+    "refs": [
+      "tests:demo-notes:results/unittest.json"
+    ],
+    "text": "커밋 24dddef의 테스트 결과는 무엇입니까?"
+  },
+  "schema": "capsule-3",
+  "tests": {
+    "classification": "real",
+    "errors": 0,
+    "expected_failures": 0,
+    "failures": 0,
+    "passed": 3,
+    "python": "3.14.6",
+    "ran": 3,
+    "records": [
+      {
+        "kind": "test",
+        "occurrence": 0,
+        "outcome": "ok",
+        "params": "",
+        "test_id": "tests.test_notes.NoteCounts.test_blank_lines_are_ignored"
+      },
+      {
+        "kind": "test",
+        "occurrence": 1,
+        "outcome": "ok",
+        "params": "",
+        "test_id": "tests.test_notes.NoteCounts.test_case_insensitivity"
+      },
+      {
+        "kind": "test",
+        "occurrence": 2,
+        "outcome": "ok",
+        "params": "",
+        "test_id": "tests.test_notes.NoteCounts.test_distinct_notes"
+      }
+    ],
+    "runner": "vcere 0.7.2",
+    "skipped": 0,
+    "source": "demo-notes:results/unittest.json",
+    "started": [
+      "tests.test_notes.NoteCounts.test_blank_lines_are_ignored",
+      "tests.test_notes.NoteCounts.test_case_insensitivity",
+      "tests.test_notes.NoteCounts.test_distinct_notes"
+    ],
+    "status": "OK",
+    "subtests_passed": 0,
+    "unexpected_successes": 0
+  }
+}
